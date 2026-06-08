@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prabesh Bhandari | Ethical Hacker & Cybersecurity Student</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Matrix Rain Canvas -->
+  <canvas id="matrixCanvas"></canvas>
+
+  <!-- Scanline overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="bracket">[</span>
+      <span class="logo-text">PB</span>
+      <span class="bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home"     class="nav-link">HOME</a></li>
+      <li><a href="#about"    class="nav-link">ABOUT</a></li>
+      <li><a href="#skills"   class="nav-link">SKILLS</a></li>
+      <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+      <li><a href="#contact"  class="nav-link">CONTACT</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>SECURE</span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <!-- Terminal Window -->
+      <div class="terminal-window fade-in">
+        <div class="terminal-bar">
+          <span class="t-dot r"></span>
+          <span class="t-dot y"></span>
+          <span class="t-dot g"></span>
+          <span class="t-title">root@prabesh ~ bash</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- Name + Role -->
+      <div class="hero-text fade-in delay-1">
+        <p class="hero-sub">// INITIALIZING PROFILE</p>
+        <h1 class="hero-name">
+          <span class="glitch" data-text="PRABESH">PRABESH</span><br>
+          <span class="glitch accent" data-text="BHANDARI">BHANDARI</span>
+        </h1>
+        <p class="hero-role"><span id="roleTyped"></span><span class="blink-cursor">|</span></p>
+        <div class="hero-badges">
+          <span class="badge">ETHICAL HACKER</span>
+          <span class="badge">CYBERSECURITY</span>
+          <span class="badge">PENTESTER</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#contact" class="btn-primary">INITIALIZE CONTACT</a>
+          <a href="#projects" class="btn-ghost">VIEW WORK</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">ABOUT<span class="accent">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-avatar">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <div class="avatar-icon">&#x1F9D1;&#x200D;&#x1F4BB;</div>
+            <div class="hex-grid"></div>
+          </div>
+        </div>
+        <div class="avatar-info">
+          <div class="info-row"><span class="info-label">NAME</span><span class="info-val">Prabesh Bhandari</span></div>
+          <div class="info-row"><span class="info-label">STATUS</span><span class="info-val online">● ONLINE</span></div>
+          <div class="info-row"><span class="info-label">LOCATION</span><span class="info-val">Kathmandu, Nepal</span></div>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="about-bio">
+          Hey, I'm <strong>Prabesh Bhandari</strong> — a passionate cybersecurity enthusiast and ethical hacking student at
+          <strong>Softwarica College of IT &amp; E-Commerce</strong>.
+        </p>
+        <p class="about-bio">
+          I'm on a mission to understand how systems break so I can help build ones that don't. My focus spans penetration testing,
+          vulnerability assessment, network security, and CTF challenges. I believe security isn't just a feature — it's a mindset.
+        </p>
+        <p class="about-bio">
+          When I'm not hunting bugs, I'm sharpening my skills on platforms like TryHackMe and HackTheBox, and diving deep into
+          the world of offensive and defensive security.
+        </p>
+        <div class="about-stats">
+          <div class="stat-box"><span class="stat-num" data-target="15">0</span><span class="stat-label">CTFs Done</span></div>
+          <div class="stat-box"><span class="stat-num" data-target="8">0</span><span class="stat-label">Projects</span></div>
+          <div class="stat-box"><span class="stat-num" data-target="3">0</span><span class="stat-label">Certs Pursuing</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">SKILLS<span class="accent">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card" data-delay="0">
+        <div class="skill-icon">🛡️</div>
+        <h3>Penetration Testing</h3>
+        <p>Web app, network, and system pentesting using industry-standard methodologies (OWASP, PTES).</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        <span class="skill-pct">78%</span>
+      </div>
+
+      <div class="skill-card" data-delay="100">
+        <div class="skill-icon">🌐</div>
+        <h3>Network Security</h3>
+        <p>TCP/IP, firewalls, IDS/IPS, Wireshark packet analysis, and network reconnaissance.</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+        <span class="skill-pct">72%</span>
+      </div>
+
+      <div class="skill-card" data-delay="200">
+        <div class="skill-icon">💻</div>
+        <h3>Linux & Scripting</h3>
+        <p>Kali Linux, Bash scripting, Python for automation and exploit development.</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+
+      <div class="skill-card" data-delay="300">
+        <div class="skill-icon">🔍</div>
+        <h3>OSINT & Recon</h3>
+        <p>Open-source intelligence gathering, Maltego, Shodan, social engineering awareness.</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+
+      <div class="skill-card" data-delay="400">
+        <div class="skill-icon">⚙️</div>
+        <h3>Tools & Frameworks</h3>
+        <p>Metasploit, Nmap, Burp Suite, Nessus, Nikto, SQLmap, Hydra, John the Ripper.</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        <span class="skill-pct">75%</span>
+      </div>
+
+      <div class="skill-card" data-delay="500">
+        <div class="skill-icon">🔐</div>
+        <h3>Cryptography</h3>
+        <p>Encryption algorithms, hash functions, PKI, SSL/TLS, and cryptographic attacks.</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+        <span class="skill-pct">65%</span>
+      </div>
+
+    </div>
+
+    <!-- Tool badges -->
+    <div class="tools-row">
+      <span class="tool-tag">Kali Linux</span>
+      <span class="tool-tag">Metasploit</span>
+      <span class="tool-tag">Burp Suite</span>
+      <span class="tool-tag">Wireshark</span>
+      <span class="tool-tag">Nmap</span>
+      <span class="tool-tag">SQLmap</span>
+      <span class="tool-tag">Hydra</span>
+      <span class="tool-tag">Python</span>
+      <span class="tool-tag">Bash</span>
+      <span class="tool-tag">OWASP</span>
+      <span class="tool-tag">Nessus</span>
+      <span class="tool-tag">Nikto</span>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">PROJECTS<span class="accent">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-tag">WEB SECURITY</span>
+          <div class="project-links">
+            <a href="#" class="proj-link" title="GitHub">⎋</a>
+          </div>
+        </div>
+        <h3 class="project-title">Web Vulnerability Scanner</h3>
+        <p class="project-desc">A Python-based automated tool to detect common web vulnerabilities including SQL Injection, XSS, and CSRF on target web apps.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Requests</span><span>BeautifulSoup</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-tag">NETWORK</span>
+          <div class="project-links">
+            <a href="#" class="proj-link" title="GitHub">⎋</a>
+          </div>
+        </div>
+        <h3 class="project-title">Network Port Scanner</h3>
+        <p class="project-desc">Custom multi-threaded port scanner with OS fingerprinting and service version detection, built as an Nmap alternative for learning.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Scapy</span><span>Threading</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-tag">OSINT</span>
+          <div class="project-links">
+            <a href="#" class="proj-link" title="GitHub">⎋</a>
+          </div>
+        </div>
+        <h3 class="project-title">OSINT Automation Tool</h3>
+        <p class="project-desc">Automates open-source intelligence gathering — email harvesting, subdomain enumeration, WHOIS lookups, and social footprinting.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Shodan API</span><span>theHarvester</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-tag">CTF</span>
+          <div class="project-links">
+            <a href="#" class="proj-link" title="GitHub">⎋</a>
+          </div>
+        </div>
+        <h3 class="project-title">CTF Write-ups Repository</h3>
+        <p class="project-desc">Documented solutions and methodologies from various CTF competitions covering web, forensics, cryptography, and binary exploitation.</p>
+        <div class="project-tech">
+          <span>TryHackMe</span><span>HackTheBox</span><span>Markdown</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-tag">PASSWORD</span>
+          <div class="project-links">
+            <a href="#" class="proj-link" title="GitHub">⎋</a>
+          </div>
+        </div>
+        <h3 class="project-title">Password Strength Analyzer</h3>
+        <p class="project-desc">Tool that evaluates password entropy, checks against known breach databases, and suggests stronger alternatives using security heuristics.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Have I Been Pwned API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-tag">PHISHING AWARENESS</span>
+          <div class="project-links">
+            <a href="#" class="proj-link" title="GitHub">⎋</a>
+          </div>
+        </div>
+        <h3 class="project-title">Phishing Simulation Lab</h3>
+        <p class="project-desc">Controlled lab environment to simulate and study phishing attacks for security awareness training purposes using GoPhish framework.</p>
+        <div class="project-tech">
+          <span>GoPhish</span><span>Docker</span><span>HTML/CSS</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">CONTACT<span class="accent">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="contact-intro">Ready to collaborate on security research, CTF teams, or internship opportunities? Let's connect.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="c-icon">📧</span>
+            <div>
+              <span class="c-label">EMAIL</span>
+              <span class="c-val">prabesh.bhandari@email.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">🎓</span>
+            <div>
+              <span class="c-label">COLLEGE</span>
+              <span class="c-val">Softwarica College of IT &amp; E-Commerce</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">📍</span>
+            <div>
+              <span class="c-label">LOCATION</span>
+              <span class="c-val">Kathmandu, Nepal</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-btn">GitHub</a>
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">TryHackMe</a>
+          <a href="#" class="social-btn">HackTheBox</a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label>NAME</label>
+          <input type="text" placeholder="Your Name" required autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label>EMAIL</label>
+          <input type="email" placeholder="your@email.com" required autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label>SUBJECT</label>
+          <input type="text" placeholder="Collaboration / Internship / CTF" autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label>MESSAGE</label>
+          <textarea rows="5" placeholder="Your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">TRANSMIT MESSAGE</button>
+        <p class="form-notice" id="formNotice"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        <span class="bracket">[</span> PRABESH BHANDARI <span class="bracket">]</span> &mdash; Ethical Hacker &amp; Cybersecurity Student
+      </p>
+      <p class="footer-sub">
+        Built with 💚 &amp; secured with 🔐 &nbsp;|&nbsp; Softwarica College of IT &amp; E-Commerce
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
